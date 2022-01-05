@@ -1,3 +1,4 @@
+## Venue Categories
 ### Types
 
 * Bar / Club
